@@ -1,0 +1,111 @@
+*{
+    margin: 0px;
+font-family: sans-serif;
+}
+@mixin button{
+    background-color: #23A6F0;
+    padding: 10px 20px;
+    color: white;
+    font-size: 13px;
+    border-radius: 5px;
+    font-weight: 600;
+    border: none;
+    
+}
+@mixin inps{
+    color: grey;
+    padding: 10px;
+background-color: #F9F9F9;
+border: 1px solid grey;
+}
+$knj:30px;
+.header{
+    background-image: url(./photo_2026-04-13_21-43-16.jpg);
+    height: 650px;
+    width: 100%;
+    background-position: center;
+background-repeat: no-repeat;
+background-size: cover;
+color: white;
+
+display: flex;
+flex-direction: column;
+
+justify-content: center;
+row-gap: 160px;
+
+ .headp{
+    display: flex;
+    gap: 30px;
+ }
+ .head{
+    display: flex;
+align-items: center;
+justify-content: space-around;
+padding-top: 20px;
+ button{
+    @include button;
+
+ }
+ }
+ .head2{
+    width: 330px;
+    display: flex;
+    flex-direction: column;
+    row-gap: 20px;
+    h1{
+        font-size: 50px;
+
+    }
+    .div{
+        display: flex;
+        gap: 10px;
+    }
+    p{
+        font-size: 20px
+    }
+.btn1{
+    @include button( );
+    border-radius: $knj;
+}
+.btn2{
+   @include button();
+   border-radius: $knj;
+   background-color:transparent ;
+   border: 1px solid white;
+}
+ }
+.right{
+    width: 260px;
+    padding: 10px;
+    background-color: white;
+    color: black;
+    display: flex;
+    flex-direction: column;
+    row-gap: 20px;
+justify-content: center; 
+.inps{
+         display: flex;
+    flex-direction: column;
+    row-gap: 10px;
+
+        input{
+            @include inps();
+    
+ width: 80%;
+        }
+    }
+    .b{
+     @include button();
+     width: 230px;
+    }
+}
+.OBW{
+    display:flex ;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+}
+ }
+ 
+

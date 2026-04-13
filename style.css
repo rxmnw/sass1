@@ -1,0 +1,113 @@
+* {
+  margin: 0px;
+  font-family: sans-serif;
+}
+
+.header {
+  background-image: url(./photo_2026-04-13_21-43-16.jpg);
+  height: 650px;
+  width: 100%;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  row-gap: 160px;
+}
+.header .headp {
+  display: flex;
+  gap: 30px;
+}
+.header .head {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  padding-top: 20px;
+}
+.header .head button {
+  background-color: #23A6F0;
+  padding: 10px 20px;
+  color: white;
+  font-size: 13px;
+  border-radius: 5px;
+  font-weight: 600;
+  border: none;
+}
+.header .head2 {
+  width: 330px;
+  display: flex;
+  flex-direction: column;
+  row-gap: 20px;
+}
+.header .head2 h1 {
+  font-size: 50px;
+}
+.header .head2 .div {
+  display: flex;
+  gap: 10px;
+}
+.header .head2 p {
+  font-size: 20px;
+}
+.header .head2 .btn1 {
+  background-color: #23A6F0;
+  padding: 10px 20px;
+  color: white;
+  font-size: 13px;
+  border-radius: 5px;
+  font-weight: 600;
+  border: none;
+  border-radius: 30px;
+}
+.header .head2 .btn2 {
+  background-color: #23A6F0;
+  padding: 10px 20px;
+  color: white;
+  font-size: 13px;
+  border-radius: 5px;
+  font-weight: 600;
+  border: none;
+  border-radius: 30px;
+  background-color: transparent;
+  border: 1px solid white;
+}
+.header .right {
+  width: 260px;
+  padding: 10px;
+  background-color: white;
+  color: black;
+  display: flex;
+  flex-direction: column;
+  row-gap: 20px;
+  justify-content: center;
+}
+.header .right .inps {
+  display: flex;
+  flex-direction: column;
+  row-gap: 10px;
+}
+.header .right .inps input {
+  color: grey;
+  padding: 10px;
+  background-color: #F9F9F9;
+  border: 1px solid grey;
+  width: 80%;
+}
+.header .right .b {
+  background-color: #23A6F0;
+  padding: 10px 20px;
+  color: white;
+  font-size: 13px;
+  border-radius: 5px;
+  font-weight: 600;
+  border: none;
+  width: 230px;
+}
+.header .OBW {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-around;
+}/*# sourceMappingURL=style.css.map */
